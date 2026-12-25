@@ -1,0 +1,34 @@
+{{- if and .Params.bookId (not .Params.isBookIndex) (not .Params.isGroupIndex) -}}
+<nav class="patristic-prev-next" aria-label="章節導覽">
+  <div class="pn-slot pn-prev">
+    {{ with .Params.prevUrl }}
+      <a href="{{ . | relURL }}" class="pn-link">
+        <span class="pn-dir">← 上一章</span>
+        <span class="pn-title">{{ $.Params.prevTitle }}</span>
+      </a>
+    {{ else }}
+      {{ with .Params.bookUrl }}
+        <a href="{{ . | relURL }}" class="pn-link">
+          <span class="pn-dir">← 返回</span>
+          <span class="pn-title">本書目錄</span>
+        </a>
+      {{ end }}
+    {{ end }}
+  </div>
+  <div class="pn-slot pn-next">
+    {{ with .Params.nextUrl }}
+      <a href="{{ . | relURL }}" class="pn-link">
+        <span class="pn-dir">下一章 →</span>
+        <span class="pn-title">{{ $.Params.nextTitle }}</span>
+      </a>
+    {{ else }}
+      {{ with .Params.bookUrl }}
+        <a href="{{ . | relURL }}" class="pn-link">
+          <span class="pn-dir">本書完 · 返回</span>
+          <span class="pn-title">全書目錄</span>
+        </a>
+      {{ end }}
+    {{ end }}
+  </div>
+</nav>
+{{- end -}}

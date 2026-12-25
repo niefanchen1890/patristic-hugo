@@ -1,0 +1,41 @@
+baseURL = "http://localhost:1313/"
+locale = "zh-Hant"
+defaultContentLanguage = "zh-hant"
+title = "教父文獻藏書閣"
+theme = "hugo-book"
+hasCJKLanguage = true
+enableRobotsTXT = false
+disableKinds = ["taxonomy", "term", "RSS"]
+summaryLength = 80
+
+[params]
+  description = "收錄教父與中世紀神學經典，一章一頁、宣紙排版與全文檢索。"
+  BookTheme = "parchment"
+  BookLayout = "centered"
+  BookToC = true
+  BookBreadcrumbs = true
+  BookPageLinks = false
+  BookSection = "docs"
+  BookSearch = false
+  BookComments = false
+  BookServiceWorker = false
+  BookPortableLinks = false
+  BookDateFormat = "2006-01-02"
+
+[markup]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      footnote = true
+      table = true
+      strikethrough = true
+      taskList = true
+      linkify = true
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[build]
+  [build.buildStats]
+    enable = false

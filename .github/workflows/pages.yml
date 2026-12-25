@@ -1,0 +1,93 @@
+name: Deploy Hugo Book + Pagefind to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HUGO_VERSION: "0.166.0"
+      TZ: "Asia/Taipei"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Install Hugo Extended
+        run: |
+          wget -q "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          sudo dpkg -i "hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          rm "hugo_extended_${HUGO_VERSION}_linux-amd64.deb"
+          hugo version
+
+      - name: Setup Node.js and Pagefind
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Build site with Hugo
+        run: |
+          BASE_URL="${{ steps.pages.outputs.base_url }}/"
+          echo "Building with baseURL=${BASE_URL}"
+          hugo --minify --baseURL "${BASE_URL}"
+
+      - name: Rewrite inline HTML book links for subpath
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          if [ -n "${BASE_PATH}" ] && [ "${BASE_PATH}" != "/" ]; then
+            python3 -c '
+          import os, pathlib
+          bp = os.environ["BASE_PATH"].rstrip("/")
+          count = 0
+          for p in pathlib.Path("public").rglob("*.html"):
+              t = p.read_text(encoding="utf-8")
+              nt = t.replace("href=\"/docs/", f"href=\"{bp}/docs/").replace("href=/docs/", f"href={bp}/docs/")
+              if nt != t:
+                  p.write_text(nt, encoding="utf-8")
+                  count += 1
+          print(f"Rewrote inline /docs/ links in {count} HTML files for subpath {bp}")
+          '
+          fi
+
+      - name: Build Pagefind index
+        run: npx pagefind --site public --output-subdir pagefind --force-language zh-hant
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

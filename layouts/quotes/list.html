@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="markdown book-article quotes-page">
+  <h1>每日教言</h1>
+  <p class="book-meta-line">{{ .Content }}</p>
+
+  <section id="daily-quote-widget" class="daily-quote-card" aria-label="精選教言">
+    <div class="dq-head">
+      <span class="dq-badge">隨機教言</span>
+      <button id="dq-next-btn" type="button" class="dq-btn">換一則 ↻</button>
+    </div>
+    <blockquote id="dq-text" class="dq-text">載入中…</blockquote>
+    <div id="dq-meta" class="dq-meta"></div>
+  </section>
+
+  <div class="quotes-controls">
+    <input id="quotes-search-input" type="search" placeholder="篩選教言內容、作者或書名…" autocomplete="off" />
+    <select id="quotes-author-select" aria-label="依作者篩選">
+      <option value="all">全部作者</option>
+    </select>
+    <span class="quotes-count">共 <strong id="quotes-visible-count">0</strong> 則</span>
+  </div>
+
+  <div id="quotes-list" class="quotes-list"></div>
+</article>
+{{ end }}

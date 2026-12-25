@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="{{ default .Language.Name .Language.Locale }}" dir="{{ default "ltr" .Site.Language.Direction }}"
+    data-theme="{{ default "parchment" .Site.Params.BookTheme }}"
+    data-layout="{{ default "centered" .Site.Params.BookLayout }}">
+
+<head>
+  {{ partial "docs/html-head" . }}
+  {{ partial "docs/inject/head" . }}
+</head>
+
+<body dir="{{ default "ltr" .Site.Language.Direction }}"
+  class="book-kind-{{ .Kind }} book-type-{{ .Type }}{{ with .Layout }} book-layout-{{ . }}{{ end }}"
+  {{ if and .Params.bookId (not .Params.isBookIndex) (not .Params.isGroupIndex) }}
+    data-book-id="{{ .Params.bookId }}"
+    data-book-title="{{ .Params.bookTitle }}"
+    data-chapter-title="{{ .Title }}"
+    data-chapter-url="{{ .RelPermalink }}"
+  {{ end }}>
+  <div class="book-container flex">
+    {{ template "menu-container" . }}
+
+    <header class="book-header hidden">
+      {{ template "header" . }}
+    </header>
+
+    <main class="book-page">
+      {{ template "breadcrumbs" . }}
+      {{ partial "docs/inject/content-before" . }}
+      {{ template "main" . }}
+      {{ partial "docs/inject/content-after" . }}
+
+      <footer class="book-footer">
+        {{ template "footer" . }}
+        {{ template "comments" . }}
+        {{ partial "docs/inject/footer" . }}
+        {{ template "copyright" . }}
+        {{ template "clipboard" . }}
+      </footer>
+
+      <label for="menu-control" class="hidden book-menu-overlay" aria-hidden="true"></label>
+    </main>
+
+    {{ template "toc-container" . }}
+  </div>
+
+  {{ partial "docs/inject/body" . }}
+  <script src="{{ "js/patristic.js" | relURL }}?v=20261225" defer></script>
+</body>
+</html>
+
+{{ define "menu-container" }}
+<aside class="book-menu" aria-label="{{ partial "docs/text/i18n" "Menu" }}">
+  <div class="book-menu-content">
+    {{ template "menu" . }}
+  </div>
+</aside>
+{{ end }}
+
+{{ define "menu" }}
+  {{ partial "docs/menu" . }}
+{{ end }}
+
+{{ define "header" }}
+  {{ partial "docs/header" . }}
+{{ end }}
+
+{{ define "breadcrumbs" }}
+  {{ if .Param "BookBreadcrumbs" | default false }}
+    {{ if not .IsHome }}
+      {{ partial "docs/breadcrumbs" . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ define "footer" }}
+  {{ partial "docs/footer" . }}
+{{ end }}
+
+{{ define "clipboard" }}
+  {{ with resources.Get "clipboard.js" | resources.Minify }}
+    <script>{{ .Content | safeJS }}</script>
+  {{ end }}
+{{ end }}
+
+{{ define "copyright" }}
+  {{ if or .Site.Copyright .Params.Copyright }}
+  <div class="book-copyright flex justify-center">
+    {{ partial "docs/copyright" . }}
+  </div>
+  {{ end }}
+{{ end }}
+
+{{ define "comments" }}
+  {{ if and .Content (.Param "BookComments") }}
+  <div class="book-comments">
+    {{- partial "docs/comments" . -}}
+  </div>
+  {{ end }}
+{{ end }}
+
+{{ define "main" }}
+  {{ if .Params.pagefind_index }}
+  <article class="markdown book-article patristic-chapter" data-pagefind-body>
+    <span class="pf-hidden-meta" data-pagefind-meta="title">{{ .Params.bookTitle }}{{ with .Params.group }} · {{ . }}{{ end }} · {{ .Title }}</span>
+    <span class="pf-hidden-meta" data-pagefind-filter="時期">{{ .Params.period }}</span>
+    <span class="pf-hidden-meta" data-pagefind-filter="傳統">{{ .Params.language }}</span>
+    {{ with .Params.author }}<span class="pf-hidden-meta" data-pagefind-filter="作者">{{ . }}</span>{{ end }}
+    {{- .Content -}}
+  </article>
+  {{ else }}
+  <article class="markdown book-article">
+    {{- .Content -}}
+  </article>
+  {{ end }}
+{{ end }}
+
+{{ define "toc-container" }}
+  {{ if .Param "BookToC" | default true }}
+  <aside class="book-toc" aria-label="{{ partial "docs/text/i18n" "Table of Contents" }}">
+    <div class="book-toc-content">
+      {{ template "toc" . }}
+    </div>
+  </aside>
+  {{ end }}
+{{ end }}
+
+{{ define "toc" }}
+  {{ partial "docs/toc" . }}
+{{ end }}

@@ -1,0 +1,19 @@
+---
+title: "瓜熱克"
+weight: 200
+bookCollapseSection: true
+bookId: "book-47"
+bookTitle: "教父及中世紀證道詞（歷代名著集成 第20卷）"
+period: "歷代選讀"
+author: "奧利金、聖奧古斯丁、聖托馬斯·阿奎納等"
+language: "希臘與拉丁教父"
+era: "3–15 世紀"
+isGroupIndex: true
+pagefind_index: false
+BookToC: false
+---
+
+# 瓜熱克
+
+- [瓜熱克：導言](/docs/selections/book-47/g20/chapter-050/)
+- [三一基督的謙卑是人類驕傲的救藥](/docs/selections/book-47/g20/chapter-051/)

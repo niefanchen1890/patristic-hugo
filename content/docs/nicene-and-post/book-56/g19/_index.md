@@ -1,0 +1,71 @@
+---
+title: "第十八卷"
+weight: 190
+bookCollapseSection: true
+bookId: "book-56"
+bookTitle: "希坡的聖奧古斯丁《上帝之城》（吳宗文譯本）"
+period: "尼西亞及之後教父"
+author: "希坡的聖奧古斯丁（吳宗文 譯）"
+language: "拉丁教父"
+era: "413–426 年"
+isGroupIndex: true
+pagefind_index: false
+BookToC: false
+---
+
+# 第十八卷
+
+- [第十八卷·提要](/docs/nicene-and-post/book-56/g19/chapter-509/)
+- [第一章前十七卷中，至基督時代，所討論的事](/docs/nicene-and-post/book-56/g19/chapter-510/)
+- [第二章由亞伯拉罕誕生，地域的君王及時代，與聖人的時代符合](/docs/nicene-and-post/book-56/g19/chapter-511/)
+- [第三章亞伯拉罕年近百歲生以撒時，誰為亞述王？誰為施西](/docs/nicene-and-post/book-56/g19/chapter-512/)
+- [第四章雅備伯及他兒子約瑟的時代](/docs/nicene-and-post/book-56/g19/chapter-513/)
+- [第五章亞治維的君王亞比，以施拉比的名字，為埃及人所敬拜](/docs/nicene-and-post/book-56/g19/chapter-514/)
+- [第六章亞治維及亞述誰為王時，雅各在埃及逝世](/docs/nicene-and-post/book-56/g19/chapter-515/)
+- [第七章誰在王位時，約瑟在埃及逝世](/docs/nicene-and-post/book-56/g19/chapter-516/)
+- [第八章摩西生在何代？當時有何種的宗教](/docs/nicene-and-post/book-56/g19/chapter-517/)
+- [第九章依照範羅，雅典在何時所建？它名字的來源](/docs/nicene-and-post/book-56/g19/chapter-518/)
+- [第十章範羅對希臘法院的名字及杜加林時的洪水，有何記述](/docs/nicene-and-post/book-56/g19/chapter-519/)
+- [第十一章何時摩西由埃及救出上帝的人民？若蘇厄何時去世，誰繼續他們的位](/docs/nicene-and-post/book-56/g19/chapter-520/)
+- [第十二章由伊撒爾民出埃及至若蘇厄逝世間，希臘的君王所立邪神的禮儀](/docs/nicene-and-post/book-56/g19/chapter-521/)
+- [第十三章猶太人民長時代，詩人的幻想](/docs/nicene-and-post/book-56/g19/chapter-522/)
+- [第十四章神學家詩人](/docs/nicene-and-post/book-56/g19/chapter-523/)
+- [第十五章亞治維人王朝的沒落，此時，沙都納的兒子比谷，由父親手中，第一個接受了勞冷底人的王國](/docs/nicene-and-post/book-56/g19/chapter-524/)
+- [第十六章狄梅代在脫羅亞城毀滅後，被列為神，據說他的同伴變成了鳥](/docs/nicene-and-post/book-56/g19/chapter-525/)
+- [第十七章範羅相信人的變化否](/docs/nicene-and-post/book-56/g19/chapter-526/)
+- [第十八章對人因魔術的變化，當作何思想](/docs/nicene-and-post/book-56/g19/chapter-527/)
+- [第十九章愛乃亞來至意大利，當時希伯來人由晗貝冬民長管轄](/docs/nicene-and-post/book-56/g19/chapter-528/)
+- [第二十章伊撒爾人民長時代後的君王](/docs/nicene-and-post/book-56/g19/chapter-529/)
+- [第二十一章拉治的第一位國王為愛乃亞，第十二位為亞凡丁，皆被封為神](/docs/nicene-and-post/book-56/g19/chapter-530/)
+- [第二十二章羅馬建成時，正值亞述帝國滅亡，希則克雅為猶太國王](/docs/nicene-and-post/book-56/g19/chapter-531/)
+- [第二十三章哀利代的女巫，在其他女巫中，特別預言基督](/docs/nicene-and-post/book-56/g19/chapter-532/)
+- [第二十四章羅馬祿在位時，有七位賢人，此時伊撒爾國的十族人民，為迦爾太人擄去為奴；羅馬祿死後，人敬以神禮](/docs/nicene-and-post/book-56/g19/chapter-533/)
+- [第二十六章七十年時期滿時，猶太人完結了奴隸生活，羅馬人亦脫離了國王的控制](/docs/nicene-and-post/book-56/g19/chapter-534/)
+- [第二十七章羅馬帝國開始，亞述的國墮落，此時預言開始](/docs/nicene-and-post/book-56/g19/chapter-535/)
+- [第二十八章對基督的《福音》，歐瑟亞及亞毛斯預言了什麼](/docs/nicene-and-post/book-56/g19/chapter-536/)
+- [第二十九章對基督及教會，依撒意亞預言了什麼](/docs/nicene-and-post/book-56/g19/chapter-537/)
+- [第三十章米該亞、約納、岳厄爾對《新約》的預言](/docs/nicene-and-post/book-56/g19/chapter-538/)
+- [第三十一章亞比底亞、納鴻、哈巴谷預言了世界將因基督而得救](/docs/nicene-and-post/book-56/g19/chapter-539/)
+- [第三十二章在晗巴谷的禱詢及歌中的預言](/docs/nicene-and-post/book-56/g19/chapter-540/)
+- [第三十三章耶利米及索福尼亞，對基督及外教人受召的預言](/docs/nicene-and-post/book-56/g19/chapter-541/)
+- [第三十四章達尼爾及以西結對基督及教會的預言](/docs/nicene-and-post/book-56/g19/chapter-542/)
+- [第三十五章晗蓋、臣加利亞及瑪拉基亞的預言](/docs/nicene-and-post/book-56/g19/chapter-543/)
+- [第三十六章以斯拉及瑪加伯書](/docs/nicene-and-post/book-56/g19/chapter-544/)
+- [第三十七章先知的權威，他們比外敦的哲學家更早](/docs/nicene-and-post/book-56/g19/chapter-545/)
+- [第三十八章有些聖人的著作，因它們的年代古遠，未被列入教會的正經書內，為使假的書籍，不混在真的書中](/docs/nicene-and-post/book-56/g19/chapter-546/)
+- [第三十九章有人說：希伯來文書，總沒有譯成他國文字](/docs/nicene-and-post/book-56/g19/chapter-547/)
+- [第四十章埃及人貪虛榮，說他們的文化竟有十萬年之久](/docs/nicene-and-post/book-56/g19/chapter-548/)
+- [第四十一章哲學家意見紛紛，而教會的正典經書卻互相吻合](/docs/nicene-and-post/book-56/g19/chapter-549/)
+- [第四十二章由上帝上智的照顧。《舊約》由希伯來文譯成希臘文，使天下萬民都能認識它](/docs/nicene-and-post/book-56/g19/chapter-550/)
+- [第四十三章七十賢士本，除了希伯來原文外，在一切譯文中佔第一位](/docs/nicene-and-post/book-56/g19/chapter-551/)
+- [第四十四章尼尼微域的毀滅，在希伯來文本是四十日，在七十賢士本則為三日，當如何理解法](/docs/nicene-and-post/book-56/g19/chapter-552/)
+- [第四十五章自聖殿修理完畢後，猶太人已沒有先知，直至基督誕生，常遭艱難，為使人理解先知在預言修理另一聖殿](/docs/nicene-and-post/book-56/g19/chapter-553/)
+- [第四十六章上帝聖子降生為人，猶太人散居各地，如所預言的](/docs/nicene-and-post/book-56/g19/chapter-554/)
+- [第四十七章在大公教會時代前，除了伊撒爾民族外，曾有上帝城的人否](/docs/nicene-and-post/book-56/g19/chapter-555/)
+- [第四十八章晗蓋的預言，不在重建聖殿，而在基督的教會中應驗了](/docs/nicene-and-post/book-56/g19/chapter-556/)
+- [第四十九章教會在現世人數眾多，許多惡人與善人流離各處](/docs/nicene-and-post/book-56/g19/chapter-557/)
+- [第五十章《福音》的宣傳，因著宣傳員的殉難，成為更著名，更有效的](/docs/nicene-and-post/book-56/g19/chapter-558/)
+- [第五十一章公教的信仰，因著異端邪說而加強](/docs/nicene-and-post/book-56/g19/chapter-559/)
+- [第五十二章可否相信，如有人所說的，十次教難後，不會有別的教難，只有假基督時代的第十一次教難](/docs/nicene-and-post/book-56/g19/chapter-560/)
+- [第五十三章我們不知最後一次教難的時期](/docs/nicene-and-post/book-56/g19/chapter-561/)
+- [第五十四章外教人以為大公教會不會超過三百六十五年，是糊塗的謊話](/docs/nicene-and-post/book-56/g19/chapter-562/)

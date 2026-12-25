@@ -1,0 +1,51 @@
+{{ define "main" }}
+{{ $lib := .Site.Data.library }}
+<article class="markdown book-article catalog-page">
+  <h1>典籍總覽</h1>
+  <p class="book-meta-line">共 <strong>{{ $lib.stats.books }}</strong> 部典籍 · <strong>{{ lang.FormatNumber 0 $lib.stats.chapters }}</strong> 章 · <strong>{{ $lib.stats.charLabel }}</strong></p>
+
+  <div class="catalog-controls">
+    <input id="catalog-filter-input" type="search" placeholder="篩選書名、作者、年代或傳統…" autocomplete="off" />
+    <div class="filter-pills" id="catalog-period-pills">
+      <button type="button" class="pill active" data-period="all">全部時期</button>
+      {{ range $lib.periods }}
+        <button type="button" class="pill" data-period="{{ .slug }}">{{ .label }} ({{ .bookCount }})</button>
+      {{ end }}
+    </div>
+    <div class="filter-pills" id="catalog-lang-pills">
+      <button type="button" class="pill active" data-lang="all">全部傳統</button>
+      {{ range $lib.languages }}
+        <button type="button" class="pill" data-lang="{{ . }}">{{ . }}</button>
+      {{ end }}
+    </div>
+    <div class="catalog-result-count">顯示 <strong id="catalog-visible-count">{{ $lib.stats.books }}</strong> 部典籍</div>
+  </div>
+
+  <div class="catalog-table-wrap">
+    <table class="catalog-table">
+      <thead>
+        <tr>
+          <th>書名</th>
+          <th>作者 / 譯者</th>
+          <th>時期</th>
+          <th>傳統</th>
+          <th>章節</th>
+          <th>字數</th>
+        </tr>
+      </thead>
+      <tbody id="catalog-tbody">
+        {{ range $lib.books }}
+          <tr data-period="{{ .periodSlug }}" data-lang="{{ .language }}" data-search="{{ .title }} {{ .author }} {{ .period }} {{ .language }} {{ .era }}">
+            <td><a href="{{ .url | relURL }}"><strong>{{ .title }}</strong></a></td>
+            <td>{{ .author }}</td>
+            <td>{{ .period }}</td>
+            <td>{{ .language }}</td>
+            <td class="num-col">{{ .chapterCount }}</td>
+            <td class="num-col">{{ .charLabel }}</td>
+          </tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+</article>
+{{ end }}

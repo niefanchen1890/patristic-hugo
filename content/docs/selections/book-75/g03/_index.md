@@ -1,0 +1,66 @@
+---
+title: "顯現期"
+weight: 30
+bookCollapseSection: true
+bookId: "book-75"
+bookTitle: "教父誦讀（安立甘）"
+period: "歷代選讀"
+author: "歷代教父與聖徒"
+language: "希臘與拉丁教父"
+era: "按節期與月份編排"
+isGroupIndex: true
+pagefind_index: false
+BookToC: false
+---
+
+# 顯現期
+
+- [顯現期第0週 · 1月6日（顯現日）｜上主在全世界顯示了他的救恩](/docs/selections/book-75/g03/chapter-043/)
+- [顯現期第0週・禮拜一｜萬古常新的奧跡](/docs/selections/book-75/g03/chapter-044/)
+- [顯現期第0週・禮拜二｜警醒吧！他將再度來臨](/docs/selections/book-75/g03/chapter-045/)
+- [顯現期第0週・禮拜三｜那願意為我們誕生者，也願意我們認識他](/docs/selections/book-75/g03/chapter-046/)
+- [顯現期第0週・禮拜四｜我仰望耶穌](/docs/selections/book-75/g03/chapter-047/)
+- [顯現期第0週・禮拜五｜基督被立為繼承人](/docs/selections/book-75/g03/chapter-048/)
+- [顯現期第0週・禮拜六｜水的聖化](/docs/selections/book-75/g03/chapter-049/)
+- [顯現期第1週｜基督的洗禮](/docs/selections/book-75/g03/chapter-050/)
+- [顯現期第1週・禮拜一｜聖靈的恩寵傾注於所有的人身上](/docs/selections/book-75/g03/chapter-051/)
+- [顯現期第1週・禮拜二｜基督受洗的奧跡](/docs/selections/book-75/g03/chapter-052/)
+- [顯現期第1週・禮拜三｜上帝成為人是要使人成為上帝](/docs/selections/book-75/g03/chapter-053/)
+- [顯現期第1週・禮拜四｜上帝之愛](/docs/selections/book-75/g03/chapter-054/)
+- [顯現期第1週・禮拜五｜主啊，你為自己造了人](/docs/selections/book-75/g03/chapter-055/)
+- [顯現期第1週・禮拜六｜上帝的受膏者](/docs/selections/book-75/g03/chapter-056/)
+- [顯現期第2週｜聖靈的果實是愛](/docs/selections/book-75/g03/chapter-057/)
+- [顯現期第2週・禮拜一｜不要拒絕主第一次來臨，以免畏懼第二次來臨](/docs/selections/book-75/g03/chapter-058/)
+- [顯現期第2週・禮拜二｜對所有疾病都有好處](/docs/selections/book-75/g03/chapter-059/)
+- [顯現期第2週・禮拜三｜勝利的，將不受第二次死亡的害](/docs/selections/book-75/g03/chapter-060/)
+- [顯現期第2週・禮拜四｜他是我們的光](/docs/selections/book-75/g03/chapter-061/)
+- [顯現期第2週・禮拜五｜他戰勝並除去了罪惡](/docs/selections/book-75/g03/chapter-062/)
+- [顯現期第2週・禮拜六｜他堪受一切讚頌](/docs/selections/book-75/g03/chapter-063/)
+- [顯現期第3週｜基督與教會的婚禮](/docs/selections/book-75/g03/chapter-064/)
+- [顯現期第3週・禮拜一｜律法藉摩西頒布，恩寵與真理卻由耶穌基督而來](/docs/selections/book-75/g03/chapter-065/)
+- [顯現期第3週・禮拜二｜在上帝希望我們去的地方](/docs/selections/book-75/g03/chapter-066/)
+- [顯現期第3週・禮拜三｜上帝的旨意引導我們達致成全](/docs/selections/book-75/g03/chapter-067/)
+- [顯現期第3週・禮拜四｜信德的能力超越人力](/docs/selections/book-75/g03/chapter-068/)
+- [顯現期第3週・禮拜五｜論信經](/docs/selections/book-75/g03/chapter-069/)
+- [顯現期第3週・禮拜六｜我們要在身上帶着基督的死](/docs/selections/book-75/g03/chapter-070/)
+- [顯現期第4週｜上帝建築並守護他的城](/docs/selections/book-75/g03/chapter-071/)
+- [顯現期第4週・禮拜一｜你們要遵從他們的教訓，不要效法他們的行為](/docs/selections/book-75/g03/chapter-072/)
+- [顯現期第4週・禮拜二｜我要在茂盛的牧場上牧羊](/docs/selections/book-75/g03/chapter-073/)
+- [顯現期第4週・禮拜三｜我現在心裡憂愁](/docs/selections/book-75/g03/chapter-074/)
+- [顯現期第4週・禮拜四｜被上帝捨棄](/docs/selections/book-75/g03/chapter-075/)
+- [顯現期第4週・禮拜五｜看他如何愛我們](/docs/selections/book-75/g03/chapter-076/)
+- [顯現期第4週・禮拜六｜愛會刺透我們](/docs/selections/book-75/g03/chapter-077/)
+- [顯現期第5週｜黑暗中的光明](/docs/selections/book-75/g03/chapter-078/)
+- [顯現期第5週・禮拜一｜審判與仁慈](/docs/selections/book-75/g03/chapter-079/)
+- [顯現期第5週・禮拜二｜皈依與改過](/docs/selections/book-75/g03/chapter-080/)
+- [顯現期第5週・禮拜三｜上帝的殿宇是聖的，你們就是他的聖殿](/docs/selections/book-75/g03/chapter-081/)
+- [顯現期第5週・禮拜四｜我將以心靈歌唱，也將以理智歌唱](/docs/selections/book-75/g03/chapter-082/)
+- [顯現期第5週・禮拜五｜在世界中，但不屬於世界](/docs/selections/book-75/g03/chapter-083/)
+- [顯現期第5週・禮拜六｜徹底的一無所有](/docs/selections/book-75/g03/chapter-084/)
+- [顯現期第6週｜上帝的國即將來臨](/docs/selections/book-75/g03/chapter-085/)
+- [顯現期第6週・禮拜一｜心靈的願望是祈禱的靈魂](/docs/selections/book-75/g03/chapter-086/)
+- [顯現期第6週・禮拜二｜我們應定時收斂心神而祈禱](/docs/selections/book-75/g03/chapter-087/)
+- [顯現期第6週・禮拜三｜論主禱文](/docs/selections/book-75/g03/chapter-088/)
+- [顯現期第6週・禮拜四｜主禱文內無所不包](/docs/selections/book-75/g03/chapter-089/)
+- [顯現期第6週・禮拜五｜我們不知道應如何祈求](/docs/selections/book-75/g03/chapter-090/)
+- [顯現期第6週・禮拜六｜聖靈為我們轉求](/docs/selections/book-75/g03/chapter-091/)

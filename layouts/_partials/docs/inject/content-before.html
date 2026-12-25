@@ -1,0 +1,11 @@
+{{ if and .Params.bookId (not .Params.isBookIndex) (not .Params.isGroupIndex) }}
+  <div class="chapter-topbar-meta">
+    <span class="meta-author">{{ .Params.author }}</span>
+    {{ with .Params.era }}<span class="meta-sep">·</span><span>{{ . }}</span>{{ end }}
+    {{ with .Params.language }}<span class="meta-sep">·</span><span>{{ . }}</span>{{ end }}
+    {{ with .Params.chapterCount }}
+      <span class="meta-sep">·</span>
+      <span>第 {{ add $.Params.chapterIndex 1 }} / {{ . }} 章</span>
+    {{ end }}
+  </div>
+{{ end }}

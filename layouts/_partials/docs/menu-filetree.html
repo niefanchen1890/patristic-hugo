@@ -1,0 +1,80 @@
+{{/* Context-aware lightweight sidebar: prevents rendering 8,893 chapter links on every page */}}
+{{ $currentPage := . }}
+{{ $bookId := .Params.bookId }}
+
+{{ if $bookId }}
+  {{/* Find the owning book section page (walk ancestors) */}}
+  {{ $bookSection := false }}
+  {{ if .Params.isBookIndex }}
+    {{ $bookSection = . }}
+  {{ else }}
+    {{ range .Ancestors }}
+      {{ if .Params.isBookIndex }}
+        {{ $bookSection = . }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+
+  <ul class="sidebar-quick-links">
+    <li><a href="{{ "/docs/" | relURL }}" class="sidebar-back-link">← 返回典籍總覽</a></li>
+    {{ if $bookSection }}
+      <li><a href="{{ $bookSection.RelPermalink }}" class="sidebar-book-root {{ if eq $currentPage $bookSection }}active{{ end }}">{{ $bookSection.Title }}（目錄）</a></li>
+    {{ end }}
+  </ul>
+
+  {{ if $bookSection }}
+    <div class="sidebar-section-label">本書章節</div>
+    {{ template "patristic-book-tree" (dict "Section" $bookSection "CurrentPage" $currentPage) }}
+  {{ end }}
+{{ else }}
+  <ul class="sidebar-quick-links">
+    <li><a href="{{ "/" | relURL }}" class="{{ if .IsHome }}active{{ end }}">首頁</a></li>
+    <li><a href="{{ "/docs/" | relURL }}" class="{{ if eq .RelPermalink "/docs/" }}active{{ end }}">典籍總覽（115 部）</a></li>
+  </ul>
+
+  <div class="sidebar-section-label">依時期瀏覽</div>
+  {{ with .Site.GetPage "docs" }}
+    <ul>
+      {{ range (where .Sections "Params.bookHidden" "ne" true) }}
+        {{ $isCurrentPeriod := or (eq $currentPage .) (.IsAncestor $currentPage) }}
+        <li>
+          <input type="checkbox" id="sec-{{ md5 .RelPermalink }}" class="toggle" {{ if $isCurrentPeriod }}checked{{ end }} />
+          <label for="sec-{{ md5 .RelPermalink }}" class="flex">
+            <a href="{{ .RelPermalink }}" class="{{ if eq $currentPage . }}active{{ end }}">{{ .Title }}</a>
+            <svg class="book-icon" aria-hidden="true">{{ partial "docs/icon" "chevron-right" }}</svg>
+          </label>
+          <ul>
+            {{ range .Sections }}
+              <li>
+                <a href="{{ .RelPermalink }}" class="sidebar-book-item">{{ .Title }}</a>
+              </li>
+            {{ end }}
+          </ul>
+        </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+{{ end }}
+
+{{ define "patristic-book-tree" }}
+  <ul>
+    {{ range .Section.Pages }}
+      {{ if .IsSection }}
+        {{ $isCur := eq $.CurrentPage . }}
+        {{ $isAnc := .IsAncestor $.CurrentPage }}
+        <li>
+          <input type="checkbox" id="grp-{{ md5 .RelPermalink }}" class="toggle" {{ if or $isCur $isAnc }}checked{{ end }} />
+          <label for="grp-{{ md5 .RelPermalink }}" class="flex">
+            <a href="{{ .RelPermalink }}" class="{{ if $isCur }}active{{ end }}">{{ .Title }}</a>
+            <svg class="book-icon" aria-hidden="true">{{ partial "docs/icon" "chevron-right" }}</svg>
+          </label>
+          {{ template "patristic-book-tree" (dict "Section" . "CurrentPage" $.CurrentPage) }}
+        </li>
+      {{ else }}
+        <li>
+          <a href="{{ .RelPermalink }}" class="{{ if eq $.CurrentPage . }}active{{ end }}">{{ .Title }}</a>
+        </li>
+      {{ end }}
+    {{ end }}
+  </ul>
+{{ end }}
