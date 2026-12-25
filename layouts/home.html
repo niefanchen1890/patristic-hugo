@@ -2,25 +2,15 @@
 {{ $lib := .Site.Data.library }}
 <div class="patristic-home">
   <section class="home-hero">
-    <div class="home-brand-row">
-      <span class="home-chi-rho" aria-hidden="true">☧</span>
-      <div>
-        <h1 class="home-title">教父文獻藏書閣</h1>
-        <p class="home-subtitle">從使徒教父到中世紀神學經典，一章一頁靜心閱讀，支援全文分片檢索。</p>
-      </div>
-    </div>
-
+    <h1 class="home-title">教父文獻藏書閣</h1>
+    <nav class="library-links" aria-label="依時期瀏覽">
+      {{ range $lib.periods }}<a href="{{ .url | relURL }}">{{ .label }}</a>{{ end }}
+    </nav>
     <form class="home-search-form" action="{{ "/search/" | relURL }}" method="get" role="search">
       <input name="q" type="search" placeholder="搜尋教父典籍內容、作者、詞彙或章節…" aria-label="全文檢索" autocomplete="off" />
       <button type="submit">全文檢索</button>
     </form>
 
-    <div class="home-stats">
-      <div class="stat-pill"><strong>{{ $lib.stats.books }}</strong><span>部典籍</span></div>
-      <div class="stat-pill"><strong>{{ lang.FormatNumber 0 $lib.stats.chapters }}</strong><span>獨立章節</span></div>
-      <div class="stat-pill"><strong>{{ $lib.stats.charLabel }}</strong><span>典籍全文</span></div>
-      <div class="stat-pill"><strong>{{ $lib.stats.quotes }}</strong><span>則每日教言</span></div>
-    </div>
   </section>
 
   <section id="home-resume-banner" class="resume-banner hidden" aria-label="繼續上次閱讀">
@@ -29,6 +19,21 @@
       <div class="resume-text"><strong id="resume-book-title"></strong> · <span id="resume-chap-title"></span></div>
     </div>
     <a id="resume-chap-link" class="btn-primary-link" href="#">繼續閱讀 →</a>
+  </section>
+
+  <section class="markdown">
+    <h2>書卷目錄</h2>
+    <p><a href="{{ "/docs/" | relURL }}">全部 {{ $lib.stats.books }} 部典籍</a> · {{ lang.FormatNumber 0 $lib.stats.chapters }} 章</p>
+    {{ range $lib.periods }}
+      <details class="library-period">
+        <summary>{{ .label }}（{{ .bookCount }} 部）</summary>
+        <ul>
+          {{ range where $lib.books "periodSlug" .slug }}
+            <li><a href="{{ .url | relURL }}">{{ .title }}</a> · {{ .author }}</li>
+          {{ end }}
+        </ul>
+      </details>
+    {{ end }}
   </section>
 
   <section id="daily-quote-widget" class="daily-quote-card" aria-label="每日教言">
@@ -41,25 +46,6 @@
     </div>
     <blockquote id="dq-text" class="dq-text">載入中…</blockquote>
     <div id="dq-meta" class="dq-meta"></div>
-  </section>
-
-  <section class="home-section">
-    <div class="section-head">
-      <h2>依時期瀏覽書庫</h2>
-      <a href="{{ "/docs/" | relURL }}">檢視全部 {{ $lib.stats.books }} 部 →</a>
-    </div>
-    <div class="period-grid">
-      {{ range $lib.periods }}
-        <a class="period-card" href="{{ .url | relURL }}">
-          <div class="period-card-top">
-            <h3>{{ .label }}</h3>
-            <span class="period-count">{{ .bookCount }} 部</span>
-          </div>
-          <p class="period-desc">{{ .description }}</p>
-          <div class="period-meta">{{ lang.FormatNumber 0 .chapterCount }} 章 · {{ .charLabel }}</div>
-        </a>
-      {{ end }}
-    </div>
   </section>
 
   <section class="home-section">

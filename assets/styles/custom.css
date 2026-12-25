@@ -473,3 +473,14 @@
     gap: 0.2rem;
   }
 }
+
+.library-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin: 1rem 0;
+}
+.library-period > summary {
+  cursor: pointer;
+  padding: .5rem 0;
+}
