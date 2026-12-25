@@ -10,7 +10,7 @@ summaryLength = 80
 
 [params]
   description = "收錄教父與中世紀神學經典，一章一頁、宣紙排版與全文檢索。"
-  BookTheme = "parchment"
+  BookTheme = "light"
   BookLayout = "centered"
   BookToC = true
   BookBreadcrumbs = true

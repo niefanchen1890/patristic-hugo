@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="{{ default .Language.Name .Language.Locale }}" dir="{{ default "ltr" .Site.Language.Direction }}"
-    data-theme="{{ default "parchment" .Site.Params.BookTheme }}"
+    data-theme="{{ default "light" .Site.Params.BookTheme }}"
     data-layout="{{ default "centered" .Site.Params.BookLayout }}">
 
 <head>
@@ -44,7 +44,7 @@
   </div>
 
   {{ partial "docs/inject/body" . }}
-  <script src="{{ "js/patristic.js" | relURL }}?v=20261225" defer></script>
+  <script src="{{ "js/patristic.js" | relURL }}?v=20261225b" defer></script>
 </body>
 </html>
 

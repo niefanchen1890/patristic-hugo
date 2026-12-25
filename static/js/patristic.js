@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var metaBase = document.querySelector("meta[name="patristic-base"]");
+  var metaBase = document.querySelector('meta[name="patristic-base"]');
   var BASE = (metaBase ? metaBase.getAttribute("content") : "/").replace(/\/+$/, "");
   function withBase(path) {
     if (!path) return "";
@@ -10,45 +10,8 @@
     return BASE + (path.charAt(0) === "/" ? path : "/" + path);
   }
 
-  function applyTheme(theme) {
-    document.documentElement.setAttribute("data-theme", theme);
-    try { localStorage.setItem("patristic-theme", theme); } catch (e) {}
-    document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
-      btn.classList.toggle("active", btn.getAttribute("data-theme-set") === theme);
-    });
-  }
-
-  function applyFontSize(size) {
-    size = Math.max(15, Math.min(26, size));
-    document.documentElement.style.setProperty("--reader-font-size", size + "px");
-    var lbl = document.getElementById("patristic-font-label");
-    if (lbl) lbl.textContent = size + "px";
-    try { localStorage.setItem("patristic-font-size", String(size)); } catch (e) {}
-  }
-
   document.addEventListener("DOMContentLoaded", function () {
-    // 1. Theme & Font controls
-    var savedTheme = "parchment";
-    var savedSize = 19;
-    try {
-      savedTheme = localStorage.getItem("patristic-theme") || "parchment";
-      savedSize = parseInt(localStorage.getItem("patristic-font-size") || "19", 10) || 19;
-    } catch (e) {}
-    applyTheme(savedTheme);
-    applyFontSize(savedSize);
-
-    document.querySelectorAll("[data-theme-set]").forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        applyTheme(btn.getAttribute("data-theme-set"));
-      });
-    });
-
-    var decBtn = document.getElementById("patristic-font-dec");
-    var incBtn = document.getElementById("patristic-font-inc");
-    if (decBtn) decBtn.addEventListener("click", function () { savedSize = Math.max(15, savedSize - 1); applyFontSize(savedSize); });
-    if (incBtn) incBtn.addEventListener("click", function () { savedSize = Math.min(26, savedSize + 1); applyFontSize(savedSize); });
-
-    // 2. Keyboard shortcut '/' to focus sidebar search
+    // 1. Keyboard shortcut '/' to focus sidebar search
     document.addEventListener("keydown", function (ev) {
       if (ev.key === "/" && !ev.ctrlKey && !ev.metaKey && !ev.altKey) {
         var tag = (ev.target && ev.target.tagName || "").toLowerCase();
@@ -58,7 +21,7 @@
       }
     });
 
-    // 3. Save reading progress on chapter pages
+    // 2. Save reading progress on chapter pages
     var body = document.body;
     if (body.dataset.bookId && body.dataset.chapterUrl) {
       try {
@@ -72,7 +35,7 @@
       } catch (e) {}
     }
 
-    // 4. Restore reading progress banner on homepage
+    // 3. Restore reading progress banner on homepage
     var resumeBanner = document.getElementById("home-resume-banner");
     if (resumeBanner) {
       try {
@@ -80,13 +43,13 @@
         if (last && last.url) {
           document.getElementById("resume-book-title").textContent = last.bookTitle || "";
           document.getElementById("resume-chap-title").textContent = last.chapterTitle || "";
-          document.getElementById("resume-chap-link").setAttribute("href", last.url);
+          document.getElementById("resume-chap-link").setAttribute("href", withBase(last.url));
           resumeBanner.classList.remove("hidden");
         }
       } catch (e) {}
     }
 
-    // 5. Daily Quotes widget + full list page
+    // 4. Daily Quotes widget + full list page
     var dqText = document.getElementById("dq-text");
     var dqMeta = document.getElementById("dq-meta");
     var dqNext = document.getElementById("dq-next-btn");
@@ -181,7 +144,7 @@
         });
     }
 
-    // 6. Catalog interactive table filter
+    // 5. Catalog interactive table filter
     var catBody = document.getElementById("catalog-tbody");
     if (catBody) {
       var catInput = document.getElementById("catalog-filter-input");

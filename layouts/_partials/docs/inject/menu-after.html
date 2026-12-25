@@ -1,21 +1,7 @@
 <div class="sidebar-extra-nav">
-  <div class="sidebar-section-label">站內功能</div>
   <ul>
     <li><a href="{{ "/search/" | relURL }}" class="{{ if eq .RelPermalink "/search/" }}active{{ end }}">全文檢索</a></li>
     <li><a href="{{ "/daily-quotes/" | relURL }}" class="{{ if eq .RelPermalink "/daily-quotes/" }}active{{ end }}">每日教言（{{ .Site.Data.library.stats.quotes }}）</a></li>
     <li><a href="{{ "/changelog/" | relURL }}" class="{{ if eq .RelPermalink "/changelog/" }}active{{ end }}">更新紀錄（{{ .Site.Data.library.stats.changelogCount }}）</a></li>
   </ul>
-</div>
-
-<div class="sidebar-reader-controls">
-  <div class="theme-switcher" role="group" aria-label="閱讀主題">
-    <button type="button" data-theme-set="parchment" title="宣紙">宣紙</button>
-    <button type="button" data-theme-set="light" title="素白">素白</button>
-    <button type="button" data-theme-set="dark" title="墨夜">墨夜</button>
-  </div>
-  <div class="font-switcher" role="group" aria-label="字體大小">
-    <button type="button" id="patristic-font-dec" title="縮小字體">A-</button>
-    <span id="patristic-font-label">19px</span>
-    <button type="button" id="patristic-font-inc" title="放大字體">A+</button>
-  </div>
 </div>
